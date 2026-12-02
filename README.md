@@ -18,7 +18,7 @@ Apasionado por integrar hardware, control industrial y análisis de datos para r
 
 | Proyecto | Tecnologías | Descripción | Repositorio |
 | :--- | :--- | :--- | :--- |
-| **Lentes de Asistencia Visual** | `Python` `OpenCV` `SolidWorks` `3D Printing` | Detección de billetes mediante visión artificial con retroalimentación por voz y montura impresa en PLA. | [Ver proyecto](#) |
+| **Lentes de Asistencia Visual** | `Python` `OpenCV` `SolidWorks` `3D Printing` | Detección de billetes mediante visión artificial con retroalimentación por voz y montura impresa en PLA. | [Ver proyecto](https://github.com/DiegoBaCkre7/lentes-vision-artificial) |
 | **Monitoreo Virtual PLC–HMI** | `OpenPLC` `Modbus` `Node-RED` `Siemens HMI` | Simulación de control y monitoreo de variables fisicoquímicas con arquitectura industrial virtualizada. | [Ver proyecto](#) |
 | **Control Dual AC vía UART** | `PIC16F628A` `C` `UART` `PCB Design` | Circuito físico en placa fenólica para control local/remoto de cargas de 120V con aislamiento por relés. | [Ver proyecto](#) |
 | **Control PWM Motor DC 24V** | `PIC16F877A` `Proteus` `MOSFET` | Regulación de velocidad por modulación de ancho de pulso con etapa de potencia optoacoplada. | [Ver proyecto](#) |
